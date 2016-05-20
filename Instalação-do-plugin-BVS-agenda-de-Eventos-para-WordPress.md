@@ -1,6 +1,6 @@
-# Instalação do Plugin Notícias da BVS para Wordpress
+# Instalação do plugin BVS agenda de Eventos para WordPress
 
-* Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
+* Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-events-calendar
 
 * Onde baixar:
 
@@ -27,11 +27,12 @@
 
 **NOTA: é necessário ter o software cliente do GIT instalado**
 
-* Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***bvs-noticias***:
+* Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***????***:
   
    ex.:
 
       _cd /sua-instância/htdocs/wp-content/plugins_
 
-      _git clone git://github.com/bireme/bvs-noticias.git bvs-noticias_
+      _git clone https://github.com/bireme/bvs-events-calendar.git bvs-events-calendar_
                   
+
