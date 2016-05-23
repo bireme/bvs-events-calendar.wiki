@@ -40,7 +40,9 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 
 * No menu lateral, navegue em 'Configurações > Leitura', no formulário de 'Configurações de Leitura' na seção `A página inicial mostra` escolha 'Uma página estática' e selecione a página que você criou anteriormente.
 
+## Apagar todos os widgets que vem por padrão nesse tema.
 
+* No menu lateral, navegue em `Aparência > Widgets  `, entre em 'Logo' e exclua todos os widgets
 
 
 
