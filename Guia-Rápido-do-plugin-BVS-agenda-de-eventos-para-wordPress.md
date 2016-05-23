@@ -32,6 +32,16 @@ Depois de completado as informações clique em 'Adicionar Site'
 
 * No subsite onde será publicada a agenda de eventos, ative o tema. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS Events Calendar**
 
-## Criar uma página que será a **Home** da sua **Agenda de Eventos**
+## Criar uma página que será a **Home** da sua Agenda de Eventos
 
 No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da página. Para finalizar clique em 'publicar'
+
+## Definir que sua página `Home` seja a padrão do seu subsite
+
+* No menu lateral, navegue em 'Configurações > Leitura', no formulário de 'Configurações de Leitura' na seção `A página inicial mostra` escolha 'Uma página estática' e selecione a página que você criou anteriormente.
+
+
+
+
+
+
