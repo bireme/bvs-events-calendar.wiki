@@ -27,7 +27,7 @@
 
 **NOTA: é necessário ter o software cliente do GIT instalado**
 
-* Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***????***:
+* Clonar o repositório abaixo do diretório ***plugins*** utilizando o nome ***bvs-events-calendar***:
   
    ex.:
 
