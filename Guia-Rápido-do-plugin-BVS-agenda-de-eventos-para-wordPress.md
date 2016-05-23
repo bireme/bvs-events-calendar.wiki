@@ -50,17 +50,14 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 
 * No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preencha os seguintes campos
 
-** Campos do formulário **
+
 
 * Título do Evento
 * Descrição do Evento
 * Data do Início
 * Data do Fim
-* Local
-  Informação que ficará armazenado como texto
-* Localização
-  Informação para o serviço de geolocalização
+* Local: `Informação que ficará armazenado como texto`
+* Localização: `Informação para o serviço de geolocalização`
 * Mensagem de inscrição
-* Homepage
-  Identificar a homepage do evento
+* Homepage: `Identificar a homepage do evento`
 * Resumo
