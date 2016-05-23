@@ -48,8 +48,7 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 
 ## Cadastrar um evento
 
-* No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preencha os seguintes campos
-
+No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preencha os seguintes campos
 
 
 * Título do Evento
