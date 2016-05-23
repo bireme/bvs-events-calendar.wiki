@@ -6,7 +6,23 @@ Recomendamos voce utilizar o plugin de noticias em um subsite.
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
-## Habilitar o tema BVS News
+## Criar um subsite para publicação da agenda de eventos
+
+No menu horizontal, em `Meus sites > Painel da Rede > Sites > Adicionar novo` no formulário preencher os campos.
+
+Exemplo:
+
+* Endereço do site (URL): `agenda-eventos`
+** Apenas letras minúsculas (a-z), números e hifens são permitidos.
+* Título do site: `Agenda de Eventos`
+* idioma do site: `Selecionar o idioma`
+* Email do admin: 'Completar com email do administrador'
+
+Depois de completado as informações, clique em 'Adicionar Site'
+
+**OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
+
+## Habilitar o tema BVS Events Calendar
 * No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **BVS Events Calendar**)
 
 ![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
