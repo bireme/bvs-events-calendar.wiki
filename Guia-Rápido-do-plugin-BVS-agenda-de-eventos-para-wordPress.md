@@ -22,7 +22,7 @@ Exemplo:
 ** Apenas letras minúsculas (a-z), números e hifens são permitidos.
 * Título do site: `Agenda de Eventos`
 * idioma do site: `Selecionar o idioma`
-* Email do admin: 'Completar com email do administrador'
+* Email do admin: `Completar com email do administrador`
 
 Depois de completado as informações clique em 'Adicionar Site'
 
