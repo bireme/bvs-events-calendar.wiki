@@ -62,6 +62,3 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 * Homepage
   _Identificar a homepage do evento_
 * Resumo
-
-
-
