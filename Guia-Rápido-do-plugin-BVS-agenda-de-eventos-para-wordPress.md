@@ -14,7 +14,7 @@ Recomendamos voce utilize o plugin BVS agenda de eventos em um subsite.
 
 ## Criar um subsite para publicação da agenda de eventos
 
-No menu horizontal, navegue em `Meus sites > Painel da Rede > Sites > Adicionar novo`, Irá aparecer um formulário onde você deve preencher os campos.
+No menu horizontal, navegue em `Meus sites > Painel da Rede > Sites > Adicionar novo`, Irá aparecer um formulário onde você deve preencher os campos:
 
 Exemplo:
 
