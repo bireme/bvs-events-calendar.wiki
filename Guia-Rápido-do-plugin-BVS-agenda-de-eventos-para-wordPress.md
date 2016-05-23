@@ -8,7 +8,7 @@ Recomendamos voce utilizar o plugin de noticias em um subsite.
 
 ## Criar um subsite para publicação da agenda de eventos
 
-No menu horizontal, em `Meus sites > Painel da Rede > Sites > Adicionar novo` no formulário preencher os campos.
+No menu horizontal, navegue em `Meus sites > Painel da Rede > Sites > Adicionar novo`, Irá aparecer um formulário onde você deve preencher os campos.
 
 Exemplo:
 
@@ -18,7 +18,7 @@ Exemplo:
 * idioma do site: `Selecionar o idioma`
 * Email do admin: 'Completar com email do administrador'
 
-Depois de completado as informações, clique em 'Adicionar Site'
+Depois de completado as informações clique em 'Adicionar Site'
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
