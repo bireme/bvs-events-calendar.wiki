@@ -55,12 +55,18 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 * Data do Início
 * Data do Fim
 * Local
+
   _Informação que ficará armazenado como texto_
+
 * Localização
+
  _Informação para o serviço de geolocalização_
+
 * Mensagem de inscrição
 * Homepage
+
   _Identificar a homepage do evento_
+
 * Resumo
 
 
