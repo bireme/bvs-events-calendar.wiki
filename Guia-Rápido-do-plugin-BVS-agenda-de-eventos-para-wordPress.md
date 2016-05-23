@@ -2,9 +2,15 @@
 
 Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
 
-Recomendamos voce utilizar o plugin de noticias em um subsite.
+Recomendamos voce utilize o plugin BVS agenda de eventos em um subsite.
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
+
+## Habilitar o tema BVS Events Calendar na rede
+
+* No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **BVS Events Calendar**)
+
+[imagem]
 
 ## Criar um subsite para publicação da agenda de eventos
 
@@ -22,9 +28,8 @@ Depois de completado as informações clique em 'Adicionar Site'
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
-## Habilitar o tema BVS Events Calendar
-* No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **BVS Events Calendar**)
+## Habilitar o tema BVS Events Calendar no subsite
 
-![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
+* No subsite onde será publicada a agenda de eventos, ative o tema. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS Events Calendar**
 
-* Depois, no site onde serão publicadas a agenda de eventos, ative o tema. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS News**
+
