@@ -44,6 +44,24 @@ No meu lateral, navegue em `Páginas > Adicionar Nova` e preencha o título da p
 
 * No menu lateral, navegue em `Aparência > Widgets  `, entre em 'Logo' e exclua todos os widgets
 
+# Como criar uma agenda de eventos
+
+## Cadastrar um evento
+
+* No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preencha os seguintes campos
+
+* 'Título do Evento'
+* 'Descrição do Evento'
+* 'Data do Início'
+* 'Data do Fim'
+* 'Local'
+** _Informação que ficará armazenado como texto_
+* 'Localização'
+** _Informação para o serviço de geolocalização_
+* 'Mensagem de inscrição'
+* 'Homepage'
+** _Identificar a homepage do evento_
+* 'Resumo'
 
 
 
