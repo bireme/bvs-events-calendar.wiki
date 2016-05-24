@@ -63,6 +63,7 @@ No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preench
 
 ## Cadastrar programas
 * Os programas são as grandes áreas ou temas que são divididos o evento. 
+ 
   Exemplo: `Programas científicos e Área temática`
  
 
