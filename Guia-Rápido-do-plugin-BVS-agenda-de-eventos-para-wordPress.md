@@ -39,9 +39,7 @@ Depois de completado as informações clique em 'Adicionar Site'
 
    Com essa configuração, a estrutura da informação da publicação da agenda será criado por padrão. 
    
-   Se for ter customização do layout da agenda de eventos, deverá ser escolhida a opção como `Uma página estática` e deve ser criada essa página e associada ao item `Eventos`
-
-
+   Para customização do layout da agenda de eventos deverá ser escolhida a opção `Uma página estática`. Essa Página deve ser criada e associada ao item `Eventos`
 
 
 ## Apagar todos os widgets que vem por padrão nesse tema.
@@ -64,6 +62,9 @@ No menu lateral, navegue em 'Eventos > Adicionar Evento', no formulário preench
 * Mensagem de inscrição
 * Homepage: `Identificar a homepage do evento`
 * Resumo
+
+**Observação:** para esse evento ser recuperado de forma estruturada preencha as opções `categorias e tags`
+
 
 ## Cadastrar programas
 * Os programas são as grandes áreas ou temas que são divididos o evento. 
