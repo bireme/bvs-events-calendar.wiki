@@ -2,7 +2,7 @@
 
 ## Instruções para instalação 
 
-### Arquivos compactados
+### Via arquivo ZIP Arquivos compactados
 
 * Baixar os arquivos compactados (.zip);
 
