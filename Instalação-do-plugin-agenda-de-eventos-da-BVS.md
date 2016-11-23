@@ -36,27 +36,7 @@
       _git clone https://github.com/bireme/bvs-events-calendar.git_
                   
 
-### Via repositório SVN
-
-**NOTA: é necessário ter o software SVN (Tortoise sob Windows) instalado.** 
-
-* Clonar o repositório abaixo do diretório '''plugins''' utilizando o nome '''archives-calendar-widget''';
-  ex.:
-
-   _cd /sua-instância/htdocs/wp-content/plugins_
-
-   _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
 
 
-## Plugins Principais 
-
-### BVS Notícias
-
-* https://github.com/bireme/bvs-noticias
-
-* Onde baixar: 
-
-  **ZIP:** https://github.com/bireme/bvs-noticias/archive/master.zip
-
-  **GIT:** https://github.com/bireme/bvs-noticias.git
+## Plugins obrigatório 
 
