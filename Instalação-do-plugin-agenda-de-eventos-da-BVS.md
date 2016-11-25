@@ -2,17 +2,18 @@
 
 ## Plugins obrigatórios 
 
-* BVS Agenda de eventos: https://github.com/bireme/bvs-noticias
+### BVS Agenda de eventos: https://github.com/bireme/bvs-noticias
 
-** Onde baixar:
+* Onde baixar:
 
   ZIP: _https://github.com/bireme/bvs-events-calendar/archive/master.zip_
 
   GIT: _https://github.com/bireme/bvs-events-calendar.git_
 
-* posts-to-posts: https://wordpress.org/plugins/posts-to-posts/
+### posts-to-posts: https://wordpress.org/plugins/posts-to-posts/
 
-** Onde baixar: 
+* Onde baixar: 
+ 
   ZIP: _https://downloads.wordpress.org/plugin/posts-to-posts.1.6.5.zip_
 
   GIT: _http://plugins.svn.wordpress.org/posts-to-posts/trunk/_
