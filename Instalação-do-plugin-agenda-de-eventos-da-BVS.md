@@ -10,7 +10,7 @@
 
   GIT: _https://github.com/bireme/bvs-events-calendar.git_
 
-### posts-to-posts: https://wordpress.org/plugins/posts-to-posts/
+### Posts-to-posts: https://wordpress.org/plugins/posts-to-posts/
 
 * Onde baixar: 
  
