@@ -3,13 +3,21 @@
 ## Plugins obrigatórios 
 
 * Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
-** _Instalação via git ou zip_
-
-* Onde baixar:
+** Onde baixar:
 
   ZIP: _https://github.com/bireme/bvs-events-calendar/archive/master.zip_
 
   GIT: _https://github.com/bireme/bvs-events-calendar.git_
+
+* posts-to-posts: https://wordpress.org/plugins/posts-to-posts/
+** Onde baixar: 
+  ZIP: _https://downloads.wordpress.org/plugin/posts-to-posts.1.6.5.zip_
+
+  GIT: _http://plugins.svn.wordpress.org/posts-to-posts/trunk/_
+
+
+
+
 
 ## Instruções para instalação 
 
