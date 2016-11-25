@@ -1,5 +1,16 @@
 # Instalação do Plugin Agenda de Eventos da BVS para Wordpress
 
+## Plugins obrigatórios 
+
+* Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
+** _Instalação via git ou zip_
+
+* Onde baixar:
+
+  ZIP: _https://github.com/bireme/bvs-events-calendar/archive/master.zip_
+
+  GIT: _https://github.com/bireme/bvs-events-calendar.git_
+
 ## Instruções para instalação 
 
 ### Via arquivo Arquivos compactados (ZIP)
@@ -37,14 +48,3 @@
    _cd /sua-instância/htdocs/wp-content/plugins_
 
    _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
-
-## Plugins obrigatórios 
-
-* Repositório Notícias da BVS para WP: https://github.com/bireme/bvs-noticias
-** _Instalação via git ou zip_
-
-* Onde baixar:
-
-  ZIP: _https://github.com/bireme/bvs-events-calendar/archive/master.zip_
-
-  GIT: _https://github.com/bireme/bvs-events-calendar.git_
