@@ -28,3 +28,4 @@ Você pode utilizar esse plugin no site principal ou em um subsite (recomendado)
 ## Limpar os widgets que vem por padrão no tema
 * Vá para o menu lateral e navegue em `Aparência > Widgets`, Selecione `Cabeçalho > Pesquisar > Excluir`. Faça esse mesmo processo para `Tópicos recentes`, `Comentários`, `Arquivos`, `Categorias` e `Meta`. 
 
+# Registrando e publicando um evento
