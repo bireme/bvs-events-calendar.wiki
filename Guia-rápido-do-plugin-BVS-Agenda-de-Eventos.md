@@ -78,7 +78,17 @@ Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e 
 
 ## ADICIONANDO SESSÃO/SUBSESSÃO
 
-OBS: **Obrigatoriamente tem que ter uma sessão ou subssesão**
+OBS: **Obrigatoriamente tem que ter preenchido um módulo de sessão**. 
+
+Vá para o menu lateral e navegue em `Sessões/subsessões > Adicionar Sessão/subsessão` e preencha os seguintes campos: 
+
+* Título
+* * **Selecionar de qual programa essa sessão pertence. Utilize o sina de + ou -**
+* Horario inicial
+* Horario final
+* Local
+* Resumo
+* Relacionar os participantes.(Related Participants) `Create connections > Selecionar > preencher o papel `  
 
 
 
