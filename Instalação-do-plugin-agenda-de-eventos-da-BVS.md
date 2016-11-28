@@ -16,7 +16,7 @@
  
   ZIP: _https://downloads.wordpress.org/plugin/posts-to-posts.1.6.5.zip_
 
-  GIT: _http://plugins.svn.wordpress.org/posts-to-posts/trunk/_
+  SVN: _http://plugins.svn.wordpress.org/posts-to-posts/trunk/_
 
 
 ## Instruções para instalação 
@@ -55,4 +55,4 @@
 
    _cd /sua-instância/htdocs/wp-content/plugins_
 
-   _sudo svn co http://plugins.svn.wordpress.org/archives-calendar-widget/trunk archives-calendar-widget_
+   _sudo svn co http://plugins.svn.wordpress.org/posts-to-posts/trunk/_
