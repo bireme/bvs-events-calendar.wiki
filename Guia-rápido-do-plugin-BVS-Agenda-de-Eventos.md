@@ -57,7 +57,7 @@ Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preench
 * Categorias
 * Tag
 
-## ADICIONAR PARTICIPANTES (recomendável). Essa informação será utilizada em todos os outros módulos (Sessões, Subsessões, apresentações)
+## ADICIONANDO PARTICIPANTES (recomendável). Essa informação será utilizada em todos os outros módulos (Sessões, Subsessões, apresentações)
 
 Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e preencha os seguintes campos:
 
@@ -75,3 +75,10 @@ Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e 
 * Resumo
 * Categorias 
 * Tags
+
+## ADICIONANDO SESSÃO/SUBSESSÃO
+
+OBS: **Obrigatoriamente tem que ter uma sessão ou subssesão**
+
+
+
