@@ -44,13 +44,12 @@ Depois de preencher os campos, `Publicar`
 ## ADICIONANDO O PROGRAMA DO EVENTO
 * **OBS: Obrigatoriamente é um programa por evento**
 * Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preencha os seguintes campos:
-* Título
-* Descrição
-* **Selecionar de qual evento esse programa pertence. Utilize o sina de + ou -**
-* Resumo
-* Categorias
-* Tag
-
+** Título
+** Descrição
+** **Selecionar de qual evento esse programa pertence. Utilize o sina de + ou -**
+** Resumo
+** Categorias
+** Tag
 
 
 
