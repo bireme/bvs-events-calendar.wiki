@@ -2,11 +2,11 @@
 
 O plugin de BVS agenda de Eventos foi desenvolvido para registrar e publicar eventos em uma instância de WordPress
 
-# Como ajustar o site para utilização do Plugin BVS Notícias
+# Como ajustar o site para utilização do Plugin BVS Agenda de Eventos
 
 Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
 
-Você pode utilizar esse plugin no site principal ou em um subsite(Recomendado).
+Você pode utilizar esse plugin no site principal ou em um subsite (recomendado).
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
@@ -16,7 +16,6 @@ Você pode utilizar esse plugin no site principal ou em um subsite(Recomendado).
 * No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Agenda de Eventos**)
 
 ' Meus Sites > Painel da Rede > plugins > '
-
 
 ## Habilitar o tema BVS Agenda de Eventos no painel da rede
 * No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **VHL Events Calendar**)
