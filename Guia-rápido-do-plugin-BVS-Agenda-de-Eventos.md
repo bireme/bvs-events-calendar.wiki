@@ -57,6 +57,8 @@ Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preench
 * Categorias
 * Tag
 
+Depois de preencher os campos, `Publicar` 
+
 ## ADICIONANDO PARTICIPANTES (recomendável). Essa informação será utilizada em todos os outros módulos (Sessões, Subsessões, apresentações)
 
 Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e preencha os seguintes campos:
@@ -76,6 +78,9 @@ Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e 
 * Categorias 
 * Tags
 
+Depois de preencher os campos, `Publicar` 
+
+
 ## ADICIONANDO SESSÃO/SUBSESSÃO
 
 OBS: **Obrigatoriamente tem que ter preenchido um módulo de sessão**. 
@@ -90,8 +95,25 @@ Vá para o menu lateral e navegue em `Sessões/subsessões > Adicionar Sessão/s
 * Resumo
 * Relacionar os participantes.(Related Participants) `Create connections > Selecionar > preencher o papel `  
 
+Depois de preencher os campos, `Publicar` 
+
+
 ## ADICIONANDO APRESENTAÇÕES
 
 Vá para o menu lateral e navegue em `Apresentações >  Adicionar Apresentação ` e preencha os seguintes campos:
 
+* Título
+* Descrição
+* Horario inicial 
+* Horário final 
+* **Selecionar de qual sessão/subsessão essa apresentação pertence. Utilize o sina de + ou -**
+* Upload da apresentação
+* Video (Link)
+* Slideshare (Link)
+* Resumo 
+* Relacionar os participantes.(Related Participants) `Create connections > Selecionar > preencher o papel `  
+* Categorias
+* Tags
+
+Depois de preencher os campos, `Publicar` 
 
