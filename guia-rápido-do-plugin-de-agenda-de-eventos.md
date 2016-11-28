@@ -1,30 +1,28 @@
 # Para que serve o plugin BVS Agenda de Eventos
 
-O plugin BVS notícias foi desenvolvido para registrar e publicar eventos em uma instância de WordPress
+O plugin de BVS agenda de Eventos foi desenvolvido para registrar e publicar eventos em uma instância de WordPress
 
 # Como ajustar o site para utilização do Plugin BVS Notícias
 
 Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
 
-Você pode utilizar o plugin de noticias no site principal ou em um subsite.
+Você pode utilizar esse plugin no site principal ou em um subsite(Recomendado).
 
 **OBS:** Essas atividades devem ser feitas pelo administrador do WordPress
 
 ***
 
-## Habilitar o plugin BVS Notícias no painel da rede
-* No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Noticias**)
+## Habilitar o plugin BVS Agenda de Eventos no painel da rede
+* No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Agenda de Eventos**)
 
-' My sites > Network Admin > plugins > '
+' Meus Sites > Painel da Rede > plugins > '
 
 
-## Habilitar o tema BVS News no painel da rede
-* No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **BVS News**)
+## Habilitar o tema BVS Agenda de Eventos no painel da rede
+* No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **VHL Events Calendar**)
 
-' My sites > Network Admin > Themes > BVS News'
+' Meus Sites > Painel da Rede > Temas > BVS News'
 
-![Ambiente de rede](http://wiki.bireme.org/pt/img_auth.php/2/27/Rede.PNG)
-
-* Depois, no site onde serão publicadas as notícias, **ative o tema novamente**. No menu lateral, navegue em `Aparência > Temas` e ative o tema **BVS News**
+* Depois, no site onde serão publicadas os eventos, **ative o tema novamente**. No menu lateral, navegue em `Aparência > Temas` e ative o tema **VHL Events Calendar**
 
 
