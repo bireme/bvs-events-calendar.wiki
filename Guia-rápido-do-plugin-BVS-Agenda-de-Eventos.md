@@ -57,5 +57,21 @@ Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preench
 * Categorias
 * Tag
 
-## ADICIONAR PARTICIPANTES (recomendável). Essa informação será utilizada em todos as outros módulos (Sessões, Subsessões, apresentações)
+## ADICIONAR PARTICIPANTES (recomendável). Essa informação será utilizada em todos os outros módulos (Sessões, Subsessões, apresentações)
 
+Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e preencha os seguintes campos:
+
+* Nome
+* Descrição
+* Cargo
+* Afiliação
+* Email
+* Imagem
+* Link para o seu curriculum
+* Site
+* Twitter
+* Facebook
+* LinkDin
+* Resumo
+* Categorias 
+* Tags
