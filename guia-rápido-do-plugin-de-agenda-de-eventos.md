@@ -1,5 +1,6 @@
-# Para que serve o plugin BVS Notícias
-O plugin BVS notícias foi desenvolvido para cadastrar noticias e clipping e publicar em uma instância de WordPress
+# Para que serve o plugin BVS Agenda de Eventos
+
+O plugin BVS notícias foi desenvolvido para registrar e publicar eventos em uma instância de WordPress
 
 # Como ajustar o site para utilização do Plugin BVS Notícias
 
