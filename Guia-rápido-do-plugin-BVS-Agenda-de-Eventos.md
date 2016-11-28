@@ -14,6 +14,7 @@ Você pode utilizar esse plugin no site principal ou em um subsite (recomendado)
 
 ## Habilitar o plugin BVS Agenda de Eventos no painel da rede
 * No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Agenda de Eventos**)
+* Agora o Site já está preparado para você entrar as informações dos eventos
 
 ' Meus Sites > Painel da Rede > plugins > '
 
