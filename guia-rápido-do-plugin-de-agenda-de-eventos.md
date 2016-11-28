@@ -4,7 +4,7 @@ O plugin de BVS agenda de Eventos foi desenvolvido para registrar e publicar eve
 
 # Como ajustar o site para utilização do Plugin BVS Agenda de Eventos
 
-Depois da instalação e ativação dos plugins, é necessário fazer ajustes iniciais.
+Depois da instalação dos plugins é necessário fazer ajustes iniciais.
 
 Você pode utilizar esse plugin no site principal ou em um subsite (recomendado).
 
