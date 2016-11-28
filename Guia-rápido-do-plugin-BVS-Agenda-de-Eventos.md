@@ -14,21 +14,32 @@ Você pode utilizar esse plugin no site principal ou em um subsite (recomendado)
 
 ## Habilitar o plugin BVS Agenda de Eventos no painel da rede
 * No menu **Administração da Rede**, habilite o plugin que você irá usar (no caso, **Plugin BVS Agenda de Eventos**)
-* Agora o Site já está preparado para você entrar as informações dos eventos
+
 
 ' Meus Sites > Painel da Rede > plugins > '
+
+***
 
 ## Habilitar o tema BVS Agenda de Eventos no painel da rede
 * No menu **Administração da Rede**, habilite o tema que você irá usar (no caso, **VHL Events Calendar**)
 
-' Meus Sites > Painel da Rede > Temas > BVS News'
+' Meus Sites > Painel da Rede > Temas > VHL Events Calendar' 
 
 * Depois, no site onde serão publicadas os eventos, **ative o tema novamente**. No menu lateral, navegue em `Aparência > Temas` e ative o tema **VHL Events Calendar**
+
+***
 
 ## Limpar os widgets que vem por padrão no tema
 * Vá para o menu lateral e navegue em `Aparência > Widgets`, Selecione `Cabeçalho > Pesquisar > Excluir`. Faça esse mesmo processo para `Tópicos recentes`, `Comentários`, `Arquivos`, `Categorias` e `Meta`. 
 
+* Agora o Site já está preparado para você entrar as informações dos eventos
+
+***
+
 # Registrando e publicando um evento
+
+***
+
 ## ADICIONANDO O EVENTO
 
 No menu lateral, Selecione `Eventos > Adicionar evento` e preencha os seguintes campos: 
@@ -45,8 +56,10 @@ No menu lateral, Selecione `Eventos > Adicionar evento` e preencha os seguintes 
 
 Depois de preencher os campos, `Publicar` 
 
+***
+
 ## ADICIONANDO O PROGRAMA DO EVENTO
-* **OBS: Obrigatoriamente é um programa por evento**
+* **OBS: Obrigatoriamente temos um programa por evento**
 
 Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preencha os seguintes campos:
 
@@ -58,6 +71,8 @@ Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preench
 * Tag
 
 Depois de preencher os campos, `Publicar` 
+
+***
 
 ## ADICIONANDO PARTICIPANTES (recomendável). Essa informação será utilizada em todos os outros módulos (Sessões, Subsessões, apresentações)
 
@@ -80,6 +95,7 @@ Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e 
 
 Depois de preencher os campos, `Publicar` 
 
+***
 
 ## ADICIONANDO SESSÃO/SUBSESSÃO
 
@@ -97,6 +113,7 @@ Vá para o menu lateral e navegue em `Sessões/subsessões > Adicionar Sessão/s
 
 Depois de preencher os campos, `Publicar` 
 
+***
 
 ## ADICIONANDO APRESENTAÇÕES
 
@@ -117,3 +134,4 @@ Vá para o menu lateral e navegue em `Apresentações >  Adicionar Apresentaçã
 
 Depois de preencher os campos, `Publicar` 
 
+***
