@@ -32,6 +32,15 @@ Você pode utilizar esse plugin no site principal ou em um subsite (recomendado)
 ## No menu lateral, Selecione `Eventos > Adicionar evento` e preencha os seguintes campos: 
 * Título
 * Descrição
-* Data do Evento
+* Data Inicial
+* Data Final
+* Local
+* Endereço
+* Categorias
+* Tags
+
+Depois de preencher os campos, `Publicar` 
+
+
 
 
