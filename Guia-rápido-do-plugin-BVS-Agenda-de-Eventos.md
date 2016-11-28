@@ -83,12 +83,15 @@ OBS: **Obrigatoriamente tem que ter preenchido um módulo de sessão**.
 Vá para o menu lateral e navegue em `Sessões/subsessões > Adicionar Sessão/subsessão` e preencha os seguintes campos: 
 
 * Título
-* * **Selecionar de qual programa essa sessão pertence. Utilize o sina de + ou -**
+* **Selecionar de qual programa essa sessão pertence. Utilize o sina de + ou -**
 * Horario inicial
 * Horario final
 * Local
 * Resumo
 * Relacionar os participantes.(Related Participants) `Create connections > Selecionar > preencher o papel `  
 
+## ADICIONANDO APRESENTAÇÕES
+
+Vá para o menu lateral e navegue em `Apresentações >  Adicionar Apresentação ` e preencha os seguintes campos:
 
 
