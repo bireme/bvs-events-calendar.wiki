@@ -29,7 +29,7 @@ Você pode utilizar esse plugin no site principal ou em um subsite (recomendado)
 * Vá para o menu lateral e navegue em `Aparência > Widgets`, Selecione `Cabeçalho > Pesquisar > Excluir`. Faça esse mesmo processo para `Tópicos recentes`, `Comentários`, `Arquivos`, `Categorias` e `Meta`. 
 
 # Registrando e publicando um evento
-## ADICIONANDO o EVENTO
+## ADICIONANDO O EVENTO
 
 No menu lateral, Selecione `Eventos > Adicionar evento` e preencha os seguintes campos: 
 
@@ -39,6 +39,7 @@ No menu lateral, Selecione `Eventos > Adicionar evento` e preencha os seguintes 
 * Data Final
 * Local
 * Endereço
+* Mensagem para inscrição
 * Categorias
 * Tags
 
@@ -56,5 +57,5 @@ Vá para o menu lateral e navegue em `Programas > Adicionar Programa ` e preench
 * Categorias
 * Tag
 
-
+## ADICIONAR PARTICIPANTES (recomendável). Essa informação será utilizada em todos as outros módulos (Sessões, Subsessões, apresentações)
 
