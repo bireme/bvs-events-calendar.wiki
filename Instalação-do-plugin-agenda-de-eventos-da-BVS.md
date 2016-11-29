@@ -3,6 +3,8 @@
 * Repositório: https://github.com/bireme/bvs-events-calendar
 
 Instalação
+  _ Diretório onde devem ser feitas as instalações > wp-content/plugins_
+
 
 * Cópia zip : https://github.com/bireme/bvs-events-calendar/archive/master.zip
 
@@ -13,6 +15,8 @@ Instalação
 ***
 
 # Instalação do Plugin Posts 2 Posts para Wordpress
+
+_ Diretório onde devem ser feitas as instalações > wp-content/plugins_
 
 * site do plugin: https://wordpress.org/plugins/posts-to-posts/
 
