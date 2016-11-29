@@ -5,7 +5,7 @@
 Instalação
 
 
-  _ Diretório onde devem ser feitas as instalações > wp-content/plugins_
+  _Diretório onde devem ser feitas as instalações > wp-content/plugins_
 
 
 * Cópia zip : https://github.com/bireme/bvs-events-calendar/archive/master.zip
@@ -23,7 +23,7 @@ Instalação
 
 Instalação: 
 
-_ Diretório onde devem ser feitas as instalações > wp-content/plugins_
+_Diretório onde devem ser feitas as instalações > wp-content/plugins_
 
 * Cópia zip : https://downloads.wordpress.org/plugin/posts-to-posts.1.6.5.zip
 
