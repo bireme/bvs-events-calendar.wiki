@@ -10,7 +10,7 @@ Instalação
 
 * Cópia zip : https://github.com/bireme/bvs-events-calendar/archive/master.zip
 
-* ou via GIT:  git clone _https://github.com/bireme/bvs-events-calendar.git
+* ou via GIT:  git clone https://github.com/bireme/bvs-events-calendar.git
 
 **NOTA: é necessário ter o software cliente do GIT instalado**
 
