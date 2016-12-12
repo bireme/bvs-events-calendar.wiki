@@ -27,6 +27,6 @@ _Diretório onde devem ser feitas as instalações > wp-content/plugins_
 
 * Cópia zip : https://downloads.wordpress.org/plugin/posts-to-posts.1.6.5.zip
 
-* ou via SVN: _sudo svn co http://plugins.svn.wordpress.org/posts-to-posts/trunk_ 
+* ou via SVN: _sudo svn co http://plugins.svn.wordpress.org/posts-to-posts/trunk_  posts-to-posts
 
 **NOTA: é necessário ter o software SVN (Tortoise sob Windows) instalado.** 
