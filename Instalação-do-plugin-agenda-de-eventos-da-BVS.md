@@ -30,3 +30,14 @@ _Diretório onde devem ser feitas as instalações > wp-content/plugins_
 * ou via SVN: _sudo svn co http://plugins.svn.wordpress.org/posts-to-posts/trunk_  posts-to-posts
 
 **NOTA: é necessário ter o software SVN (Tortoise sob Windows) instalado.** 
+
+***
+
+# Configuração multi-idiomas com o plugin polylang
+
+* Prerequisitos:  Estar instalado e ativado no site o plugin polylang:  https://br.wordpress.org/plugins/polylang/
+
+* Configuração:  No menu lateral ir  --> languages --> Settings --> Custom post type and Taxonomies --> Habilitar "Eventos", "Programas", "Sessões", "Subsessões", "Apresentações", "Participantes" --> Salvar as alterações 
+
+
+
