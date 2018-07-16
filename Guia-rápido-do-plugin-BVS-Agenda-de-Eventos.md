@@ -95,6 +95,8 @@ Vá para o menu lateral e navegue em `Participantes > Adicionar Participante` e 
 
 Depois de preencher os campos, `Publicar` 
 
+OBS: `Quando se está trabalhando com vários idiomas, com o plugin multilang, é necessário cadastrar um participante por idioma` 
+
 ***
 
 ## ADICIONANDO SESSÃO/SUBSESSÃO
